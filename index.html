@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — WhatsApp Messaging App</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --green:   #25D366;
+    --dark:    #111B21;
+    --mid:     #202C33;
+    --muted:   #8696A0;
+    --text:    #E9EDEF;
+    --sub:     #AEBAC1;
+    --border:  #2A3942;
+    --card:    #182229;
+  }
+
+  body {
+    background: var(--dark);
+    color: var(--text);
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    font-size: 15px;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+
+  /* ── HEADER ── */
+  header {
+    background: var(--mid);
+    border-bottom: 1px solid var(--border);
+    padding: 28px 24px;
+    text-align: center;
+  }
+
+  .logo-wrap {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  .logo-icon {
+    width: 36px; height: 36px;
+    background: var(--green);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  .logo-icon svg { width: 20px; height: 20px; fill: #fff; }
+
+  .logo-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--text);
+    letter-spacing: 0.01em;
+  }
+
+  header h1 {
+    font-size: 13px;
+    font-weight: 400;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+  }
+
+  /* ── MAIN ── */
+  main {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+  }
+
+  .meta-bar {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+    padding-bottom: 28px;
+    border-bottom: 1px solid var(--border);
+    font-size: 13px;
+    color: var(--muted);
+  }
+
+  .meta-bar span { display: flex; align-items: center; gap: 6px; }
+
+  /* ── SECTIONS ── */
+  section {
+    margin-bottom: 36px;
+  }
+
+  section h2 {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--green);
+    margin-bottom: 14px;
+  }
+
+  section p {
+    color: var(--sub);
+    margin-bottom: 12px;
+  }
+
+  section p:last-child { margin-bottom: 0; }
+
+  /* ── CARDS ── */
+  .card-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 4px;
+  }
+
+  @media (max-width: 540px) {
+    .card-grid { grid-template-columns: 1fr; }
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 18px;
+  }
+
+  .card-label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+
+  .card-value {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--text);
+  }
+
+  /* ── DIVIDER ── */
+  hr {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 36px 0;
+  }
+
+  /* ── LIST ── */
+  ul.clean {
+    list-style: none;
+    padding: 0;
+  }
+
+  ul.clean li {
+    color: var(--sub);
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  ul.clean li:last-child { border-bottom: none; }
+
+  ul.clean li::before {
+    content: '';
+    width: 6px; height: 6px;
+    background: var(--green);
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 8px;
+  }
+
+  /* ── CONTACT BOX ── */
+  .contact-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--green);
+    border-radius: 8px;
+    padding: 20px 24px;
+  }
+
+  .contact-box p { color: var(--sub); }
+  .contact-box a { color: var(--green); text-decoration: none; }
+  .contact-box a:hover { text-decoration: underline; }
+
+  /* ── FOOTER ── */
+  footer {
+    text-align: center;
+    padding: 24px;
+    font-size: 12px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+  }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo-wrap">
+    <div class="logo-icon">
+      <!-- WhatsApp icon path -->
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+        <path d="M12 2C6.477 2 2 6.477 2 12c0 1.89.524 3.659 1.438 5.168L2 22l4.964-1.418A9.953 9.953 0 0012 22c5.523 0 10-4.477 10-10S17.523 2 12 2zm0 18a7.946 7.946 0 01-4.049-1.109l-.29-.173-3.004.859.857-3.015-.19-.31A7.944 7.944 0 014 12c0-4.418 3.582-8 8-8s8 3.582 8 8-3.582 8-8 8z"/>
+      </svg>
+    </div>
+    <span class="logo-name">WhatsApp Messaging App</span>
+  </div>
+  <h1>Privacy Policy</h1>
+</header>
+
+<!-- MAIN CONTENT -->
+<main>
+
+  <div class="meta-bar">
+    <span>📅 Effective Date: July 13, 2026</span>
+    <span>🔄 Last Updated: July 13, 2026</span>
+    <span>🌐 Platform: WhatsApp Business API</span>
+  </div>
+
+  <!-- OVERVIEW -->
+  <section>
+    <h2>Overview</h2>
+    <p>
+      This Privacy Policy describes how our WhatsApp Messaging Application ("App", "we", "us", or "our")
+      collects, uses, and handles information when you use our service. This App is built on the
+      Meta WhatsApp Business Platform API and is used for sending business communications
+      to opted-in recipients.
+    </p>
+    <p>
+      We are committed to protecting your privacy and handling your data with transparency and care.
+    </p>
+  </section>
+
+  <hr>
+
+  <!-- WHAT WE COLLECT -->
+  <section>
+    <h2>Information We Collect</h2>
+    <p>We collect only the minimum information necessary to deliver our messaging service:</p>
+    <ul class="clean">
+      <li>Phone numbers of recipients who have explicitly opted in to receive messages</li>
+      <li>Business name and contact details provided by the account holder</li>
+      <li>Message content composed and sent through the App</li>
+      <li>Message delivery status and read receipts provided by WhatsApp</li>
+      <li>Device and session information for security and authentication purposes</li>
+      <li>WhatsApp Business Account ID and associated API credentials</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <!-- HOW WE USE IT -->
+  <section>
+    <h2>How We Use Your Information</h2>
+    <p>Information collected is used solely for the following purposes:</p>
+    <ul class="clean">
+      <li>Sending WhatsApp messages to recipients who have consented to receive them</li>
+      <li>Tracking delivery and read status of sent messages</li>
+      <li>Managing contact lists and message templates</li>
+      <li>Authenticating users and securing access to the App</li>
+      <li>Improving App performance and troubleshooting issues</li>
+      <li>Complying with Meta's WhatsApp Business Platform policies</li>
+    </ul>
+    <p>
+      We do not sell, rent, or share your personal data with third parties for marketing purposes.
+    </p>
+  </section>
+
+  <hr>
+
+  <!-- DATA SHARING -->
+  <section>
+    <h2>Data Sharing</h2>
+    <p>
+      We share data only in the following limited circumstances:
+    </p>
+    <ul class="clean">
+      <li>
+        <strong>Meta Platforms / WhatsApp:</strong> Messages and recipient phone numbers are
+        transmitted via the WhatsApp Business API. Meta's own Privacy Policy governs their
+        handling of this data.
+      </li>
+      <li>
+        <strong>Legal Requirements:</strong> We may disclose information if required by law,
+        regulation, or valid legal process.
+      </li>
+      <li>
+        <strong>Service Providers:</strong> We may use third-party hosting or infrastructure
+        providers who are contractually bound to protect your data.
+      </li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <!-- DATA STORAGE -->
+  <section>
+    <h2>Data Storage &amp; Retention</h2>
+
+    <div class="card-grid">
+      <div class="card">
+        <div class="card-label">Storage Location</div>
+        <div class="card-value">India (local servers)</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Retention Period</div>
+        <div class="card-value">90 days after last activity</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Encryption</div>
+        <div class="card-value">In transit (TLS) &amp; at rest</div>
+      </div>
+      <div class="card">
+        <div class="card-label">Access Control</div>
+        <div class="card-value">Role-based, authenticated users only</div>
+      </div>
+    </div>
+
+    <p style="margin-top:16px;">
+      Message logs and contact data are retained for 90 days from the date of last use,
+      after which they are permanently deleted. Account holders may request earlier deletion
+      at any time.
+    </p>
+  </section>
+
+  <hr>
+
+  <!-- USER RIGHTS -->
+  <section>
+    <h2>Your Rights</h2>
+    <p>You have the following rights regarding your data:</p>
+    <ul class="clean">
+      <li><strong>Access:</strong> Request a copy of the personal data we hold about you</li>
+      <li><strong>Correction:</strong> Request correction of inaccurate or incomplete data</li>
+      <li><strong>Deletion:</strong> Request permanent deletion of your data from our systems</li>
+      <li><strong>Opt-Out:</strong> Recipients may opt out of receiving messages at any time by replying STOP</li>
+      <li><strong>Portability:</strong> Request your data in a portable, machine-readable format</li>
+    </ul>
+    <p>
+      To exercise any of these rights, contact us using the details below. We will respond
+      within 30 days of receiving your request.
+    </p>
+  </section>
+
+  <hr>
+
+  <!-- WHATSAPP COMPLIANCE -->
+  <section>
+    <h2>WhatsApp Policy Compliance</h2>
+    <p>
+      This App operates in full compliance with Meta's WhatsApp Business Messaging Policy.
+      Specifically:
+    </p>
+    <ul class="clean">
+      <li>Messages are sent only to users who have explicitly opted in</li>
+      <li>We do not send spam, unsolicited messages, or bulk promotional messages without consent</li>
+      <li>All message templates are pre-approved through Meta's template approval process</li>
+      <li>We honor all opt-out requests immediately and permanently</li>
+      <li>We do not use the WhatsApp API to scrape data or contact unknown users</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <!-- CHILDREN -->
+  <section>
+    <h2>Children's Privacy</h2>
+    <p>
+      This App is not intended for use by individuals under the age of 13. We do not
+      knowingly collect personal data from children. If you believe we have inadvertently
+      collected data from a minor, please contact us immediately for deletion.
+    </p>
+  </section>
+
+  <hr>
+
+  <!-- CHANGES -->
+  <section>
+    <h2>Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. When we do, we will revise
+      the "Last Updated" date at the top of this page. We encourage you to review this
+      policy periodically. Continued use of the App after changes constitutes acceptance
+      of the updated policy.
+    </p>
+  </section>
+
+  <hr>
+
+  <!-- CONTACT -->
+  <section>
+    <h2>Contact Us</h2>
+    <div class="contact-box">
+      <p style="margin-bottom:12px;">
+        For any privacy-related questions, data deletion requests, or concerns,
+        please contact us:
+      </p>
+      <p><strong style="color:#E9EDEF;">Marine Marketing Services</strong></p>
+      <p>4/8 Lakdi Bunder Road, Darukhana, Reay Road</p>
+      <p>Mumbai, Maharashtra 400010 — India</p>
+      <p style="margin-top:10px;">
+        📧 Email: <a href="mailto:kevin@afleo.com">kevin@afleo.com</a>
+      </p>
+      <p>📞 Phone: +91 9930367267</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © 2026 Marine Marketing Services. This privacy policy applies to the WhatsApp Business API application
+  registered under Meta Developer Account.
+</footer>
+
+</body>
+</html>
